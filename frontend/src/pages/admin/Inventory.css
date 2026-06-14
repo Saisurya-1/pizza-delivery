@@ -1,0 +1,45 @@
+.inv-page{min-height:100vh;background:#0f0f1a;color:#fff;padding:40px 28px 80px;}
+.inv-hdr{margin-bottom:32px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;}
+.inv-hdr h1{font-size:28px;font-weight:800;}
+.inv-hdr h1 span{color:#f4a261;}
+.add-btn{padding:12px 24px;background:linear-gradient(135deg,#2d6a4f,#40916c);color:#fff;border:none;border-radius:12px;font-size:14px;font-weight:700;cursor:pointer;transition:0.3s;}
+.add-btn:hover{transform:translateY(-2px);}
+.low-banner{background:linear-gradient(135deg,rgba(230,57,70,0.15),rgba(244,162,97,0.15));border:1px solid rgba(230,57,70,0.3);border-radius:12px;padding:16px 20px;margin-bottom:24px;}
+.low-banner h3{font-size:14px;font-weight:700;color:#f4a261;margin-bottom:8px;}
+.low-tags{display:flex;flex-wrap:wrap;gap:8px;}
+.low-tag{background:rgba(230,57,70,0.2);border:1px solid rgba(230,57,70,0.4);color:#ff6b6b;padding:4px 12px;border-radius:20px;font-size:12px;font-weight:600;}
+.low-tag.crit{background:rgba(230,57,70,0.4);border-color:#e63946;color:#fff;}
+.inv-tabs{display:flex;gap:8px;margin-bottom:28px;flex-wrap:wrap;}
+.inv-tab{padding:10px 22px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:30px;color:#888;font-size:13px;font-weight:600;cursor:pointer;transition:0.3s;}
+.inv-tab:hover{color:#fff;}
+.inv-tab.active{background:linear-gradient(135deg,#e63946,#f4a261);border-color:transparent;color:#fff;}
+.inv-wrap{background:#1a1a2e;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,0.06);}
+.inv-tbl{width:100%;border-collapse:collapse;}
+.inv-tbl th{padding:14px 16px;text-align:left;font-size:11px;font-weight:700;color:#555;text-transform:uppercase;letter-spacing:0.5px;border-bottom:1px solid rgba(255,255,255,0.06);}
+.inv-tbl td{padding:14px 16px;border-bottom:1px solid rgba(255,255,255,0.04);font-size:14px;color:#ccc;}
+.inv-tbl tr:last-child td{border-bottom:none;}
+.s-ok{color:#81c784;font-weight:700;}
+.s-low{color:#ffb74d;font-weight:700;}
+.s-crit{color:#ef5350;font-weight:700;}
+.badge-ok{background:rgba(46,125,50,0.2);color:#81c784;padding:4px 12px;border-radius:20px;font-size:11px;font-weight:700;}
+.badge-low{background:rgba(245,127,23,0.2);color:#ffb74d;padding:4px 12px;border-radius:20px;font-size:11px;font-weight:700;}
+.badge-crit{background:rgba(230,57,70,0.2);color:#ef5350;padding:4px 12px;border-radius:20px;font-size:11px;font-weight:700;}
+.sedit{display:flex;align-items:center;gap:8px;}
+.sinput{width:80px;padding:6px 10px;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);border-radius:8px;color:#fff;font-size:13px;text-align:center;outline:none;font-family:Poppins,sans-serif;}
+.sinput:focus{border-color:#f4a261;}
+.save-btn{padding:5px 12px;background:#2d6a4f;color:#fff;border:none;border-radius:8px;font-size:12px;font-weight:600;cursor:pointer;}
+.save-btn:hover{background:#40916c;}
+.del-btn{padding:5px 12px;background:rgba(230,57,70,0.2);color:#ef5350;border:1px solid rgba(230,57,70,0.3);border-radius:8px;font-size:12px;cursor:pointer;}
+.del-btn:hover{background:rgba(230,57,70,0.35);}
+.modal-ov{position:fixed;inset:0;background:rgba(0,0,0,0.7);display:flex;align-items:center;justify-content:center;z-index:999;padding:20px;animation:fadeIn 0.2s ease;}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.modal-box{background:#1a1a2e;border:1px solid rgba(255,255,255,0.1);border-radius:20px;padding:36px;width:100%;max-width:480px;animation:slideUp 0.3s ease;}
+@keyframes slideUp{from{transform:translateY(30px);opacity:0}to{transform:translateY(0);opacity:1}}
+.modal-title{font-size:20px;font-weight:700;margin-bottom:24px;color:#fff;}
+.mform label{display:block;font-size:12px;font-weight:600;color:#888;text-transform:uppercase;letter-spacing:0.5px;margin-bottom:6px;}
+.mform input,.mform select{width:100%;padding:11px 14px;background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:10px;color:#fff;font-size:14px;font-family:Poppins,sans-serif;outline:none;margin-bottom:16px;}
+.mform input:focus,.mform select:focus{border-color:#f4a261;}
+.mform select option{background:#1a1a2e;}
+.modal-acts{display:flex;gap:12px;margin-top:8px;}
+.modal-save{flex:1;padding:12px;background:linear-gradient(135deg,#2d6a4f,#40916c);color:#fff;border:none;border-radius:10px;font-weight:700;cursor:pointer;}
+.modal-cancel{flex:1;padding:12px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);color:#aaa;border-radius:10px;font-weight:600;cursor:pointer;}

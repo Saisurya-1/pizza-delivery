@@ -1,0 +1,10 @@
+﻿const express = require('express');
+const router = express.Router();
+const { getInventory, updateStock, addItem, deleteItem } = require('../controllers/inventoryController');
+const { protect } = require('../middleware/auth');
+const { adminOnly } = require('../middleware/adminAuth');
+router.get('/', getInventory);
+router.post('/', protect, adminOnly, addItem);
+router.put('/:id', protect, adminOnly, updateStock);
+router.delete('/:id', protect, adminOnly, deleteItem);
+module.exports = router;

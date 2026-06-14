@@ -1,0 +1,11 @@
+
+.navbar{position:sticky;top:0;z-index:1000;background:linear-gradient(135deg,#1d1d1d,#2d1f1f);box-shadow:0 2px 20px rgba(0,0,0,0.3);padding:0 24px;height:70px;display:flex;align-items:center;justify-content:space-between;}
+.navbar-brand{display:flex;align-items:center;gap:10px;font-size:22px;font-weight:800;color:#fff;}
+.navbar-brand span{color:#f4a261;}
+.navbar-links{display:flex;align-items:center;gap:8px;list-style:none;}
+.navbar-links a{display:flex;align-items:center;gap:6px;padding:8px 16px;color:#ccc;font-size:14px;font-weight:500;border-radius:8px;transition:0.3s;}
+.navbar-links a:hover,.navbar-links a.active{background:rgba(230,57,70,0.2);color:#f4a261;}
+.navbar-logout{display:flex;align-items:center;gap:6px;padding:8px 18px;background:linear-gradient(135deg,#e63946,#f4a261);color:#fff;border:none;border-radius:8px;font-size:14px;font-weight:600;cursor:pointer;transition:0.3s;}
+.navbar-logout:hover{transform:translateY(-1px);}
+.admin-badge{background:linear-gradient(135deg,#457b9d,#1d3557);color:#fff;padding:3px 10px;border-radius:20px;font-size:11px;font-weight:700;margin-left:6px;}
+@media(max-width:768px){.navbar-links{gap:4px;}.navbar-links a{padding:8px 10px;font-size:13px;}}

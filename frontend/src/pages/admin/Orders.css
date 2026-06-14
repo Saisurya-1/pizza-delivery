@@ -1,0 +1,31 @@
+.oadm-page{min-height:100vh;background:#0f0f1a;color:#fff;padding:40px 28px 80px;}
+.oadm-hdr{margin-bottom:32px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;}
+.oadm-hdr h1{font-size:28px;font-weight:800;}
+.oadm-hdr h1 span{color:#f4a261;}
+.ftabs{display:flex;gap:8px;margin-bottom:28px;flex-wrap:wrap;}
+.ftab{padding:8px 20px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:30px;color:#888;font-size:13px;font-weight:600;cursor:pointer;transition:0.3s;}
+.ftab:hover{color:#fff;}
+.ftab.active{background:linear-gradient(135deg,#457b9d,#1d3557);border-color:#457b9d;color:#fff;}
+.orders-grid{display:flex;flex-direction:column;gap:20px;}
+.oadm-card{background:#1a1a2e;border:1px solid rgba(255,255,255,0.06);border-radius:16px;padding:24px;transition:0.3s;}
+.oadm-card:hover{border-color:rgba(255,255,255,0.1);}
+.oac-top{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:12px;margin-bottom:16px;}
+.oac-num{font-size:18px;font-weight:800;color:#fff;}
+.oac-cust{font-size:14px;color:#888;margin-top:2px;}
+.oac-cust strong{color:#ccc;}
+.oac-date{font-size:12px;color:#555;margin-top:2px;}
+.oac-price{font-size:22px;font-weight:800;color:#f4a261;}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px;}
+.chip{background:rgba(255,255,255,0.06);border-radius:20px;padding:5px 14px;font-size:12px;color:#aaa;}
+.chip strong{color:#fff;}
+.stat-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;}
+.cur-badge{padding:6px 16px;border-radius:20px;font-size:12px;font-weight:700;}
+.cb-p{background:rgba(21,101,192,0.2);color:#64b5f6;}
+.cb-r{background:rgba(230,81,0,0.2);color:#ffb74d;}
+.cb-k{background:rgba(245,127,23,0.2);color:#fff176;}
+.cb-d{background:rgba(46,125,50,0.2);color:#81c784;}
+.sselect{padding:8px 14px;background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.15);border-radius:10px;color:#fff;font-size:13px;font-family:Poppins,sans-serif;outline:none;cursor:pointer;}
+.sselect option{background:#1a1a2e;}
+.upd-btn{padding:8px 20px;background:linear-gradient(135deg,#e63946,#f4a261);color:#fff;border:none;border-radius:10px;font-size:13px;font-weight:700;cursor:pointer;transition:0.3s;}
+.upd-btn:hover{transform:translateY(-1px);}
+.upd-btn:disabled{opacity:0.6;cursor:not-allowed;transform:none;}
